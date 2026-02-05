@@ -1,2 +1,19 @@
-# employee-management-system-java
-Employee Management System is a Java-based application designed to manage employee details efficiently. It helps store, update, search, and delete employee records, track roles and salaries, and reduce manual work, making organizational management faster, accurate, and reliable.
+# Employee Management System (Java)
+
+This project is a simple employee management application developed using Java. 
+It demonstrates object-oriented programming concepts for storing and displaying 
+employee details.
+
+## Technologies Used
+- Java
+- OOP Concepts
+
+## Features
+- Add employee details
+- Display employee records
+- Basic console-based application
+
+## How to Run
+Compile and run:
+javac Main.java
+java Main
